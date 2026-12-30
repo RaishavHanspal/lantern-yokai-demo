@@ -1,0 +1,160 @@
+{
+  "bundles": [
+    {
+      "name": "boot",
+      "assets": [
+        {
+          "alias": "atlas:ui",
+          "src": "assets/atlases/ui.json"
+        },
+        {
+          "alias": "logo_crest",
+          "src": "assets/img/logo_crest.webp"
+        },
+        {
+          "alias": "title_words",
+          "src": "assets/img/title_words.webp"
+        },
+        {
+          "alias": "studio_lockup_row",
+          "src": "assets/img/studio_lockup_row.webp"
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "assets": [
+        {
+          "alias": "atlas:symbols",
+          "src": "assets/atlases/symbols.json"
+        },
+        {
+          "alias": "atlas:pieces",
+          "src": "assets/atlases/pieces.json"
+        },
+        {
+          "alias": "atlas:fx",
+          "src": "assets/atlases/fx.json"
+        },
+        {
+          "alias": "atlas:kitsune",
+          "src": "assets/atlases/kitsune.json"
+        },
+        {
+          "alias": "atlas:tanuki",
+          "src": "assets/atlases/tanuki.json"
+        },
+        {
+          "alias": "reel_frame",
+          "src": "assets/img/reel_frame.webp"
+        },
+        {
+          "alias": "reel_bg",
+          "src": "assets/img/reel_bg.webp"
+        }
+      ]
+    },
+    {
+      "name": "loading_landscape",
+      "assets": [
+        {
+          "alias": "bg_loading",
+          "src": "assets/img/bg_loading.webp"
+        },
+        {
+          "alias": "bg_loading_life",
+          "src": "assets/img/bg_loading_life.webp"
+        },
+        {
+          "alias": "atlas:bg_loading_loose",
+          "src": "assets/atlases/bg_loading_loose.json"
+        }
+      ]
+    },
+    {
+      "name": "loading_portrait",
+      "assets": [
+        {
+          "alias": "bg_loading_portrait",
+          "src": "assets/img/bg_loading_portrait.webp"
+        },
+        {
+          "alias": "bg_loading_portrait_life",
+          "src": "assets/img/bg_loading_portrait_life.webp"
+        },
+        {
+          "alias": "atlas:bg_loading_portrait_loose",
+          "src": "assets/atlases/bg_loading_portrait_loose.json"
+        }
+      ]
+    },
+    {
+      "name": "main_landscape",
+      "assets": [
+        {
+          "alias": "bg_main",
+          "src": "assets/img/bg_main.webp"
+        },
+        {
+          "alias": "bg_main_life",
+          "src": "assets/img/bg_main_life.webp"
+        },
+        {
+          "alias": "atlas:bg_main_loose",
+          "src": "assets/atlases/bg_main_loose.json"
+        }
+      ]
+    },
+    {
+      "name": "main_portrait",
+      "assets": [
+        {
+          "alias": "bg_main_portrait",
+          "src": "assets/img/bg_main_portrait.webp"
+        },
+        {
+          "alias": "bg_main_portrait_life",
+          "src": "assets/img/bg_main_portrait_life.webp"
+        },
+        {
+          "alias": "atlas:bg_main_portrait_loose",
+          "src": "assets/atlases/bg_main_portrait_loose.json"
+        }
+      ]
+    },
+    {
+      "name": "feature_landscape",
+      "assets": [
+        {
+          "alias": "bg_bonus",
+          "src": "assets/img/bg_bonus.webp"
+        },
+        {
+          "alias": "bg_bonus_life",
+          "src": "assets/img/bg_bonus_life.webp"
+        },
+        {
+          "alias": "atlas:bg_bonus_loose",
+          "src": "assets/atlases/bg_bonus_loose.json"
+        }
+      ]
+    },
+    {
+      "name": "feature_portrait",
+      "assets": [
+        {
+          "alias": "bg_bonus_portrait",
+          "src": "assets/img/bg_bonus_portrait.webp"
+        },
+        {
+          "alias": "bg_bonus_portrait_life",
+          "src": "assets/img/bg_bonus_portrait_life.webp"
+        },
+        {
+          "alias": "atlas:bg_bonus_portrait_loose",
+          "src": "assets/atlases/bg_bonus_portrait_loose.json"
+        }
+      ]
+    }
+  ]
+}
